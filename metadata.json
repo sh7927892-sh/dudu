@@ -1,0 +1,6 @@
+{
+  "name": "두더지 잡기 아케이드",
+  "description": "단일 index.html로 즐기는 밝고 경쾌한 잔디밭 테마의 30초 두더지 잡기 게임과 브라우저 로컬 랭킹 보드입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
